@@ -1,0 +1,1 @@
+ALTER TABLE `attendanceSessions` ADD `gracePeriod` int DEFAULT 0 NOT NULL;

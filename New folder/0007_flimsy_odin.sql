@@ -1,0 +1,1 @@
+ALTER TABLE `lessons` ADD `quotaApplied` boolean DEFAULT false NOT NULL;

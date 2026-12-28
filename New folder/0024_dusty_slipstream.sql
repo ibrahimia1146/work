@@ -1,0 +1,2 @@
+ALTER TABLE `students` ADD `branchId` int;--> statement-breakpoint
+ALTER TABLE `students` ADD CONSTRAINT `students_branchId_branches_id_fk` FOREIGN KEY (`branchId`) REFERENCES `branches`(`id`) ON DELETE set null ON UPDATE no action;
